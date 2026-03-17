@@ -1,0 +1,8 @@
+Sale Invoice - 2025-04-28 11:11:09
+Customer: Alice
+
+Product: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 4
+Free Items: 1
+Paid Quantity: 3

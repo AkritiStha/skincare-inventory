@@ -1,0 +1,5 @@
+Vitamin C Serum, Garnier, 188, 1000.0, France
+Skin Cleanser, Cetaphil, 100, 280.0, Switzerland
+Sunscreen, Aqualogica, 191, 700.0, India
+Aloe Vera Gel, Nature's Essence, 150, 350.0, Nepal
+Day Cream, Lakme, 120, 500.0, India
